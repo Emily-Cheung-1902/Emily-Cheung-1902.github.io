@@ -8,6 +8,8 @@ redirect_from:
 ---
 
 
+<p class="intro-quote">You start with not knowing.</p>
+
 I’m **Yufei Zhang** (张雨菲）, a master’s student in **Computational Communication** at the **School of Journalism and Communication, Nanjing University**.
 
 My research focuses on health communication and mental health. I am interested in how older adults experience, understand, and express loneliness, depression, and other mental health challenges, as well as how major life events shape their psychological adaptation, social relationships, and lived experiences. I also examine how aging, later life, and older adults’ experiences are represented in media, public discourse, and broader social narratives, and how these representations shape societal understandings of aging populations.
