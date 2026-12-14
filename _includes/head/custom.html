@@ -17,9 +17,8 @@
 <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
-{% if page.url == '/' or page.url == '/index.html' %}
 <style>
-  /* Home page, light theme only */
+  /* Site-wide light theme */
   html:not([data-theme="dark"]) {
     --global-bg-color: #faf8f5;
     --global-text-color: #1d2433;
@@ -32,28 +31,42 @@
     --global-link-color-hover: #163866;
     --global-border-color: #e4ded4;
     --global-footer-bg-color: #f2eee8;
-    --home-gold: #d9a441;
+    --site-gold: #d9a441;
   }
   html:not([data-theme="dark"]) .greedy-nav .visible-links a::before {
-    background-color: var(--home-gold);
+    background-color: var(--site-gold);
     height: 2px;
   }
-  html:not([data-theme="dark"]) .masthead__menu-item--lg a {
+  html:not([data-theme="dark"]) .masthead__menu-item--lg a,
+  html:not([data-theme="dark"]) .greedy-nav a[href="{{ base_path }}{{ page.url }}"] {
     color: var(--global-text-color);
   }
-  html:not([data-theme="dark"]) .greedy-nav .masthead__menu-item--lg a::before {
+  html:not([data-theme="dark"]) .greedy-nav a[href="{{ base_path }}{{ page.url }}"]::before {
     transform: scaleX(1);
   }
   html:not([data-theme="dark"]) .author__avatar img {
     background-color: #fff;
-    border-color: #fff;
-    box-shadow: 0 0 0 2px var(--home-gold), 0 10px 28px rgba(20, 30, 50, .14);
+    outline: 2px solid var(--site-gold);
+    outline-offset: -2px;
   }
   html:not([data-theme="dark"]) .author__urls a {
     color: var(--global-link-color);
   }
+  .page__content .intro-quote {
+    margin: 0 0 1.1em;
+    font: italic clamp(1.35rem, 2.4vw, 1.8rem)/1.35 Georgia, "Times New Roman", serif;
+    color: var(--global-link-color);
+    text-wrap: balance;
+  }
+  .intro-quote::after {
+    content: "";
+    display: block;
+    width: 2.5rem;
+    height: 2px;
+    margin-top: .5em;
+    background: var(--site-gold, #d9a441);
+  }
 </style>
-{% endif %}
 
 <!-- end custom head snippets -->
 
